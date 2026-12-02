@@ -6,4 +6,4 @@ patches:
 - path: patch-replicas.yaml
 images:
 - name: nginx
-  newTag: "inexistant"
+  newTag: "1.27"
